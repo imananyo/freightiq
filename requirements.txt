@@ -1,0 +1,22 @@
+# Tested versions (Python 3.12). PuLP is pinned below 3: PuLP 4 no longer bundles the CBC solver.
+anthropic==2.25.0
+duckdb==2.0.1
+fastapi==0.168.4
+httpx==0.29.0
+joblib==1.6.0
+lightgbm==4.7.0
+networkx==3.7
+numpy==2.5.5
+ortools==9.15.6755
+pandas==3.1.2
+plotly==7.3.0
+PuLP==2.9.0
+pyarrow==26.0.1
+pydantic==2.14.4
+pydeck==0.9.4
+pytest==9.2.0
+scikit-learn==1.10.0
+statsmodels==0.15.0
+streamlit==1.69.0
+uvicorn[standard]==0.58.0
+xgboost==3.5.0

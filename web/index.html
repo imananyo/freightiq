@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FreightIQ · Freight Optimisation Intelligence</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23257de0'/><text x='16' y='22' font-size='16' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'>F</text></svg>" />
+  <link rel="stylesheet" href="/static/vendor/maplibre-gl.css" />
+  <link rel="stylesheet" href="/static/css/app.css" />
+  <script src="/static/vendor/maplibre-gl.js"></script>
+  <script src="/static/vendor/plotly-basic.min.js"></script>
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark">F</div>
+        <div><div class="brand-name">FreightIQ</div><div class="brand-sub">Freight optimisation intelligence</div></div>
+      </div>
+      <nav class="nav" id="nav"></nav>
+      <div class="sidebar-foot" id="sidebar-foot">Synthetic data from FreightIQ's causal simulator. Not operator data.</div>
+    </aside>
+    <div class="main">
+      <header class="topbar">
+        <button class="menu-btn" id="menu-btn" aria-label="Menu"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+        <h1 id="page-title">FreightIQ</h1>
+        <span class="crumb" id="page-crumb"></span>
+        <span class="spacer"></span>
+        <span class="chip" id="chip-data"><span class="dot"></span>Connecting…</span>
+        <span class="chip" id="chip-ai"><span class="dot"></span>Copilot</span>
+      </header>
+      <section class="content" id="view"></section>
+    </div>
+  </div>
+  <div class="toasts" id="toasts"></div>
+  <script type="module" src="/static/js/main.js"></script>
+</body>
+</html>
