@@ -1,8 +1,9 @@
 .venv/
-data/
+/data/
 __pycache__/
 *.pyc
 .pytest_cache/
 *.duckdb
 *.duckdb.wal
 .env
+video/out/

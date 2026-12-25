@@ -34,7 +34,9 @@ export function plot(el, traces, layout = {}) {
     if ((t.type || "scatter") === "scatter" && t.mode !== "markers") t.line = { width: 2, ...(t.line || {}) };
     if (t.type === "bar") t.marker = { ...(t.marker || {}), line: { color: "#ffffff", width: 1 } };
   });
-  Plotly.react(el, traces, merge(base, layout), config);
+  // fresh copy each time: Plotly writes computed values (e.g. the auto-detected axis type) back into the
+  // layout it is given, which would leak one chart's date axis into every chart drawn after it
+  Plotly.react(el, traces, merge(structuredClone(base), layout), config);
 }
 
 export const line = (x, y, name, color, extra = {}) => ({ x, y, name, type: "scatter", mode: "lines", line: { color }, ...extra });
